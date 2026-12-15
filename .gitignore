@@ -1,0 +1,6 @@
+.env
+.venv/
+data/uploads/
+data/tracker.db
+__pycache__/
+models/

@@ -1,0 +1,20 @@
+[
+  {"id": "o1", "title": "Stage PFE - Agents IA et RAG", "company": "NovaTech", "location": "Tunis", "type": "Stage PFE",
+   "description": "Concevoir un assistant RAG et des agents LLM pour le support client.",
+   "required_skills": ["python", "langchain", "rag", "llm"], "nice_to_have": ["docker", "fastapi", "git"]},
+  {"id": "o2", "title": "Stage - Developpeur Full Stack Java/Angular", "company": "DataBridge", "location": "Sfax", "type": "Stage",
+   "description": "Participer au developpement d'une application web de gestion.",
+   "required_skills": ["java", "spring boot", "angular", "sql"], "nice_to_have": ["docker", "git", "ci/cd"]},
+  {"id": "o3", "title": "Stage PFE - Vision par ordinateur", "company": "VisionLab", "location": "Tunis", "type": "Stage PFE",
+   "description": "Detection et reconnaissance d'objets pour un systeme de controle d'acces.",
+   "required_skills": ["python", "computer vision", "pytorch", "opencv"], "nice_to_have": ["docker", "git"]},
+  {"id": "o4", "title": "Stage - Data Analyst BI", "company": "InsightWorks", "location": "Sousse", "type": "Stage",
+   "description": "Construire des tableaux de bord et automatiser des rapports.",
+   "required_skills": ["power bi", "sql", "python", "pandas"], "nice_to_have": ["tableau"]},
+  {"id": "o5", "title": "Stage - Ingenieur MLOps", "company": "CloudForge", "location": "Remote", "type": "Stage",
+   "description": "Industrialiser des modeles de machine learning (pipelines, deploiement).",
+   "required_skills": ["python", "docker", "kubernetes", "ci/cd", "machine learning"], "nice_to_have": ["aws", "git"]},
+  {"id": "o6", "title": "Ingenieur NLP junior", "company": "LinguaAI", "location": "Tunis", "type": "Premier emploi",
+   "description": "Developper des modeles de traitement du langage pour l'analyse de documents.",
+   "required_skills": ["python", "nlp", "scikit-learn", "pandas"], "nice_to_have": ["transformers", "langchain"]}
+]

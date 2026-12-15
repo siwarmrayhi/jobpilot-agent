@@ -1,0 +1,16 @@
+PRENOM NOM (CV d'exemple fictif)
+Etudiante en 3e annee du cycle ingenieur en informatique, specialite genie logiciel.
+
+COMPETENCES
+Python, Java, Spring Boot, Angular, SQL, MySQL, Docker, Git, machine learning, computer vision, NLP, scikit-learn, pandas, LangChain
+
+PROJETS
+- Application web de gestion hospitaliere (Angular, Spring Boot, MySQL).
+- Systeme de reconnaissance faciale et de detection de presence (Python, computer vision).
+- Application de generation d'emails par fine-tuning d'un modele de langage (NLP).
+
+EXPERIENCE
+- Stage en intelligence artificielle et vision par ordinateur.
+
+LANGUES
+Francais, anglais.

@@ -1,0 +1,54 @@
+[
+ {
+  "id": "c1",
+  "text": "Etudiant en genie logiciel. Developpement web full stack : Java, Spring Boot, Angular, MySQL, API REST. Projet de gestion de stock. Git."
+ },
+ {
+  "id": "c2",
+  "text": "Eleve ingenieur data. Python, pandas, scikit-learn, machine learning. Projet de classification de sentiments sur des avis clients (NLP, TF-IDF). Git."
+ },
+ {
+  "id": "c3",
+  "text": "Passionne de computer vision. Python, PyTorch, OpenCV, detection d'objets avec YOLO, reconnaissance faciale. Stage en vision par ordinateur. Docker, Git."
+ },
+ {
+  "id": "c4",
+  "text": "Profil analyse de donnees. Power BI, SQL, Python, pandas, Excel avance. Creation de tableaux de bord de ventes et de rapports automatises."
+ },
+ {
+  "id": "c5",
+  "text": "Profil DevOps. Docker, Kubernetes, GitLab CI/CD, Linux, Python. Mise en place de pipelines de deploiement et de supervision. Notions de machine learning."
+ },
+ {
+  "id": "c6",
+  "text": "Developpeur IA generative. Python, LangChain, RAG, bases vectorielles, API de LLM, FastAPI. Projet d'assistant de support client. Docker, Git."
+ },
+ {
+  "id": "c7",
+  "text": "Etudiante en informatique. Traitement automatique du langage naturel, classification de textes, extraction d'entites. Python, scikit-learn, pandas. Memoire sur l'analyse d'avis."
+ },
+ {
+  "id": "c8",
+  "text": "Developpeur front-end. Angular, TypeScript, HTML, CSS, notions de Java. Integration de maquettes et applications web responsives. Git."
+ },
+ {
+  "id": "c9",
+  "text": "Ingenieur logiciel polyvalent. Java, Spring Boot, Angular, SQL, Docker, Git, CI/CD, Python. Plusieurs applications web en equipe."
+ },
+ {
+  "id": "c10",
+  "text": "Etudiant en intelligence artificielle. Reconnaissance d'images, detection d'objets, reseaux de neurones convolutifs, PyTorch, Python. Projet de controle d'acces par camera."
+ },
+ {
+  "id": "c11",
+  "text": "Debutant. HTML, CSS, bases de Python, Word et Excel. Cherche a decouvrir le domaine informatique."
+ },
+ {
+  "id": "c12",
+  "text": "Ingenieur ML. Python, machine learning, Docker, Kubernetes, MLflow, CI/CD, AWS. Industrialisation et deploiement de modeles en production."
+ },
+ {
+  "id": "c13",
+  "text": "Developpeur Python backend. FastAPI, agents LLM, chatbots, RAG, LangChain, API OpenAI. Application d'assistant conversationnel. Git, Docker."
+ }
+]
